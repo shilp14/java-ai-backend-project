@@ -1,0 +1,35 @@
+## SHIPPING-01 | Standard shipping
+Standard shipping is available for domestic orders. Estimated delivery is 3 to 6 business days after dispatch; this is an estimate, not a guaranteed arrival date.
+
+## SHIPPING-02 | Express shipping
+Express shipping is estimated at 1 to 2 business days after dispatch for eligible domestic addresses. Availability is shown at checkout.
+
+## SHIPPING-03 | Processing time
+Orders are usually processed within 1 business day. Orders placed on weekends or store holidays begin processing on the next business day.
+
+## SHIPPING-04 | Tracking
+When an order dispatches, the customer receives a tracking link by email. Tracking may take up to 24 hours to show its first carrier scan.
+
+## SHIPPING-05 | Address changes
+Customers may request an address change before an order is dispatched. After dispatch, support cannot guarantee an address change.
+
+## SHIPPING-06 | Shipping fee refunds
+Standard shipping fees are refundable when the store confirms it shipped the wrong item. Express shipping fees are not refunded for a change-of-mind return.
+
+## SHIPPING-07 | Delayed deliveries
+If tracking has not changed for 5 business days, contact support with the order number. Support will investigate with the carrier.
+
+## SHIPPING-08 | Lost packages
+If the carrier confirms a package is lost, support will offer a replacement or refund. A late estimated delivery date alone does not establish that a package is lost.
+
+## SHIPPING-09 | Split shipments
+Items in one order may ship in separate packages. Each dispatched package receives its own tracking link.
+
+## SHIPPING-10 | International shipping
+International shipping is available only to destinations listed at checkout. Customs charges and local import taxes are paid by the customer unless checkout explicitly says otherwise.
+
+## SHIPPING-11 | Delivery restrictions
+Express shipping is not available for PO boxes. Some oversized items have extra restrictions shown at checkout.
+
+## SHIPPING-12 | Holiday volume
+During major holidays, order processing and carrier delivery may take longer than usual. Any updated delivery estimate shown at checkout takes precedence over the standard estimate.

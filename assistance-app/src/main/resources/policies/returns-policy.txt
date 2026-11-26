@@ -1,0 +1,35 @@
+## RETURNS-01 | Standard return window
+Most undamaged items may be returned within 30 days of delivery. The customer must provide an order number or proof of purchase.
+
+## RETURNS-02 | Headphones
+Undamaged headphones may be returned within 30 days of delivery. Headphones damaged by the customer are not eligible for a standard return.
+
+## RETURNS-03 | Damaged on arrival
+If an item arrives damaged, the customer must contact support within 7 days of delivery and include photos. The damaged-on-arrival process applies even when the item cannot be returned under the standard window.
+
+## RETURNS-04 | Incorrect item
+If the store shipped the wrong item, the customer should contact support within 14 days of delivery. The store pays the return shipping cost for this case.
+
+## RETURNS-05 | Unopened accessories
+Unopened accessories may be returned within 45 days of delivery. Opened accessories follow the standard 30-day window if undamaged.
+
+## RETURNS-06 | Digital gift cards
+Digital gift cards cannot be returned or refunded after delivery. A gift card that failed to arrive should be reported to support.
+
+## RETURNS-07 | Final sale
+Items labeled Final Sale on the product page or receipt are not eligible for a change-of-mind return. An item that arrived damaged should follow the damaged-on-arrival process.
+
+## RETURNS-08 | Return shipping
+For a change-of-mind return, the customer pays return shipping. The store pays return shipping for confirmed damaged-on-arrival or incorrect-item cases.
+
+## RETURNS-09 | Refund method
+Approved refunds go to the original payment method. This sample policy does not promise a specific bank processing time.
+
+## RETURNS-10 | Exchanges
+The store does not offer direct exchanges. Return an eligible item for a refund and place a new order for the replacement item.
+
+## RETURNS-11 | Bundles
+All items in a bundle must be returned together for a full bundle refund. If a customer wants to return one bundle component, support must review the request manually.
+
+## RETURNS-12 | Return request details
+To start a return, provide the order number, item name, delivery date, and reason. Support will provide the return instructions after reviewing eligibility.
